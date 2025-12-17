@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=Items
+comment1.params=pName\ pDescription\ pWeight
+comment1.target=Items(java.lang.String,\ java.lang.String,\ int)
+comment1.text=\r\n\ constructeur\r\n\ \r\n\ @param\ pName\r\n\ @param\ pDescription\r\n\ @param\ pWeight\r\n
+comment2.params=
+comment2.target=java.lang.String\ getItemName()
+comment2.text=\r\n\ acc\u00E8de\ au\ nom\ de\ l'item\r\n\ \r\n\ @return\ aName\r\n
+comment3.params=
+comment3.target=java.lang.String\ getItemDescription()
+comment3.text=\r\n\ acc\u00E8de\ \u00E0\ la\ description\ de\ l'item\r\n\ \r\n\ @return\ aDescription\r\n
+comment4.params=
+comment4.target=int\ getItemWeight()
+comment4.text=\r\n\ acc\u00E8de\ au\ poids\ de\ l'item\r\n\ \r\n\ @return\ aWeight\r\n
+numComments=5

@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=ItemList
+comment1.params=
+comment1.target=ItemList()
+comment1.text=\r\n\ constructeur\r\n
+comment2.params=
+comment2.target=java.lang.String\ getItemString()
+comment2.text=\r\n\ ajoute\ un\ item\ \u00E0\ la\ liste\r\n\ \r\n\ @return\ vReturnString\r\n
+comment3.params=pKey\ pItem
+comment3.target=void\ putItem(java.lang.String,\ Items)
+comment4.params=pKey
+comment4.target=Items\ getCurrentItem(java.lang.String)
+comment5.params=pKey\ pItemToRemov
+comment5.target=void\ removeItem(java.lang.String,\ Items)
+comment6.params=pKey
+comment6.target=boolean\ containsItem(java.lang.String)
+numComments=7

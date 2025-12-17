@@ -1,0 +1,39 @@
+go east 
+look File
+go north
+go south 
+take Beamer
+back 
+charge Beamer
+go west
+take Glasses
+go up
+go north
+look
+go west 
+back
+back
+go est
+take Phone
+back
+fire Beamer
+go west
+go west
+look List
+go down
+look Knife
+take Knife
+take cookie
+go south
+drop Glasses
+take Photos
+fire Beamer
+go west
+charge Beamer
+go up 
+go west 
+take Computer
+fire Beamer
+drop Computer
+drop cookie
+eat cookie

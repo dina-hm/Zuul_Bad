@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Command
+comment0.text=\r\n\ Classe\ Command\ -\ une\ commande\ du\ jeu\ d'aventure\ Zuul.\r\n\r\n\ @author\ Hamadeh\ Dina\r\n
+comment1.params=pFirst\ pSecond
+comment1.target=Command(java.lang.String,\ java.lang.String)
+comment1.text=\r\n\ constructeur\ naturel\r\n\ \r\n\ @param\ pFirst,\ pSecond\r\n
+comment2.params=
+comment2.target=java.lang.String\ getCommandWord()
+comment2.text=\r\n\ accesseur\ aCommandWord\r\n\ \r\n\ @return\ aCommandWord\r\n
+comment3.params=
+comment3.target=java.lang.String\ getSecondWord()
+comment3.text=\r\n\ accesseur\ aSecondWord\r\n\ \r\n\ @return\ aSecondWord\r\n
+comment4.params=
+comment4.target=boolean\ hasSecondWord()
+comment4.text=\r\n\ savoir\ si\ il\ y\ a\ un\ deuxieme\ mot\r\n\ \r\n\ @return\ false,\ true\r\n
+comment5.params=
+comment5.target=boolean\ isUnknown()
+comment5.text=\r\n\ savoir\ si\ le\ mot\ est\ connu\r\n\ \r\n\ @return\ true,\ false\r\n
+numComments=6

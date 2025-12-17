@@ -1,0 +1,25 @@
+go east 
+take File
+go east
+take Bracelet
+back
+go south
+take File
+back
+back
+go west
+take List
+go down
+take Knife
+eat cookie
+go south
+take Photos
+back
+back
+back
+go up
+go west
+take Computer
+back
+back
+win

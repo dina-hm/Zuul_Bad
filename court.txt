@@ -1,0 +1,12 @@
+go up
+go noth
+go west
+back
+go east
+take Phone
+back
+go west
+take Computer
+back
+go down
+go north take Key3
